@@ -1,0 +1,16 @@
+{
+  "name": "evilchess",
+  "module": "src/server/server.ts",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/server/server.ts",
+    "dev": "bun run --watch src/server/server.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
